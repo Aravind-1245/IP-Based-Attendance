@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>College Attendance System</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image/profile.png">
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- AOS (Animate On Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+</head>
+
+<body>
+    <div class="container" data-aos="zoom-in" data-aos-duration="700" data-aos-easing="ease-out-cubic">
+        <div class="toolbar">
+            <button id="modeToggle" class="toggle" aria-label="Toggle dark mode">🌙 Dark</button>
+        </div>
+
+        <div class="header" data-aos="fade-up" data-aos-delay="50">
+            <div class="logo">🎓</div>
+            <div class="title-wrap">
+                <h1>College Attendance System</h1>
+                <div class="subtitle">Mark your presence quickly and securely</div>
+            </div>
+        </div>
+
+        <div class="card" data-aos="fade-up" data-aos-delay="120">
+            <div class="form-group">
+                <label for="studentId">Select Your Student ID</label>
+                <select id="studentId" aria-label="Student ID">
+                    <option value="">— Select Student ID —</option>
+                </select>
+            </div>
+
+            <button id="markAttendance" class="btn" disabled data-aos="fade-up" data-aos-delay="180">
+                <span>Mark Attendance</span>
+            </button>
+
+            <div id="loading" class="loading">
+                <div class="spinner" aria-hidden="true"></div>
+                <span>Processing your attendance…</span>
+            </div>
+
+            <div id="status" class="status" role="alert"></div>
+
+            <div class="ip-info" data-aos="fade-up" data-aos-delay="220">
+                <div>Your IP: <strong><span id="userIP">Detecting…</span></strong></div>
+                <div>School IP: <strong id="schoolIPText">YOUR_PUBLIC_IP</strong></div>
+                <div><strong>Note:</strong> You must be connected to school Wi-Fi</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
